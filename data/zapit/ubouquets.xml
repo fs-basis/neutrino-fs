@@ -140,6 +140,83 @@
 		<S i="1354" t="3ef" on="1" s="192" frq="11303" n="ORF V"/>
 		<S i="134e" t="3ef" on="1" s="192" frq="11303" n="ORF WIEN"/>
 	</Bouquet>
+	<Bouquet name="SKY">
+		<S i="7f" t="d" on="85" s="192" frq="11992" n="13th Street"/>
+		<S i="7eb" t="c" on="85" s="192" frq="12304" n="AXN Black"/>
+		<S i="7ec" t="b" on="85" s="192" frq="12382" n="AXN White"/>
+		<S i="85" t="2" on="85" s="192" frq="11758" n="Beate Uhse"/>
+		<S i="194" t="b" on="85" s="192" frq="12382" n="Cartoon Network"/>
+		<S i="1c" t="c" on="85" s="192" frq="12304" n="Cartoonito"/>
+		<S i="192" t="2" on="85" s="192" frq="11758" n="Crime + Investigation"/>
+		<S i="84" t="b" on="85" s="192" frq="12382" n="DAZN 1"/>
+		<S i="7a" t="b" on="85" s="192" frq="12382" n="DAZN 2"/>
+		<S i="16" t="2" on="85" s="192" frq="11758" n="Heimatkanal"/>
+		<S i="71" t="b" on="85" s="192" frq="12382" n="HISTORY Channel"/>
+		<S i="191" t="b" on="85" s="192" frq="12382" n="Jukebox"/>
+		<S i="a8" t="b" on="85" s="192" frq="12382" n="Motorvision+"/>
+		<S i="82" t="6" on="85" s="192" frq="11914" n="NatGeo"/>
+		<S i="77" t="4" on="85" s="192" frq="12032" n="NatGeo Wild"/>
+		<S i="1b" t="d" on="85" s="192" frq="11992" n="Nicktoons"/>
+		<S i="155" t="4" on="85" s="192" frq="12032" n="Prime Sportsbar"/>
+		<S i="206" t="2" on="85" s="192" frq="11758" n="Romance TV"/>
+		<S i="6e" t="d" on="85" s="192" frq="11992" n="Sky Atlantic"/>
+		<S i="74" t="4" on="85" s="192" frq="12032" n="Sky Cinema Action"/>
+		<S i="6f" t="d" on="85" s="192" frq="11992" n="Sky Cinema Blockbuster"/>
+		<S i="6b" t="c" on="85" s="192" frq="12304" n="Sky Cinema Classics"/>
+		<S i="8b" t="2" on="85" s="192" frq="11758" n="Sky Cinema Feelgood"/>
+		<S i="83" t="6" on="85" s="192" frq="11914" n="Sky Cinema Premiere"/>
+		<S i="d" t="6" on="85" s="192" frq="11914" n="Sky Crime"/>
+		<S i="70" t="d" on="85" s="192" frq="11992" n="Sky Documentaries"/>
+		<S i="17" t="4" on="85" s="192" frq="12032" n="Sky Krimi"/>
+		<S i="76" t="6" on="85" s="192" frq="11914" n="Sky Nature"/>
+		<S i="93" t="2" on="85" s="192" frq="11758" n="Sky One"/>
+		<S i="7e" t="c" on="85" s="192" frq="12304" n="Sky Sci-Fi"/>
+		<S i="8e" t="b" on="85" s="192" frq="12382" n="Sky Showcase"/>
+		<S i="65" t="10" on="85" s="192" frq="11798" n="Universal TV"/>
+		<S i="88" t="b" on="85" s="192" frq="12382" n="Warner TV Comedy"/>
+		<S i="8c" t="4" on="85" s="192" frq="12032" n="Warner TV Film"/>
+		<S i="7b" t="10" on="85" s="192" frq="11798" n="Warner TV Serie"/>
+	</Bouquet>
+	<Bouquet name="Spocht">
+		<S i="10c" t="6" on="85" s="192" frq="11914" n="Sky Sport 1"/>
+		<S i="116" t="2" on="85" s="192" frq="11758" n="Sky Sport 2"/>
+		<S i="120" t="c" on="85" s="192" frq="12304" n="Sky Sport 3"/>
+		<S i="12a" t="4" on="85" s="192" frq="12032" n="Sky Sport 4"/>
+		<S i="134" t="4" on="85" s="192" frq="12032" n="Sky Sport 5"/>
+		<S i="13e" t="6" on="85" s="192" frq="11914" n="Sky Sport 6"/>
+		<S i="148" t="c" on="85" s="192" frq="12304" n="Sky Sport 7"/>
+		<S i="152" t="10" on="85" s="192" frq="11798" n="Sky Sport 8"/>
+		<S i="102" t="b" on="85" s="192" frq="12382" n="Sky Sport 9"/>
+		<S i="10d" t="b" on="85" s="192" frq="12382" n="Sky Sport 10"/>		
+		<S i="8f" t="4" on="85" s="192" frq="12032" n="Sky Sport Austria 1"/>
+		<S i="149" t="d" on="85" s="192" frq="11992" n="Sky Sport Austria 2"/>
+		<S i="153" t="2" on="85" s="192" frq="11758" n="Sky Sport Austria 3"/>
+		<S i="103" t="b" on="85" s="192" frq="12382" n="Sky Sport Austria 4"/>
+		<S i="146" t="b" on="85" s="192" frq="12382" n="Sky Sport Austria 5"/>
+		<S i="156" t="10" on="85" s="192" frq="11798" n="Sky Sport Austria 6"/>
+		<S i="105" t="c" on="85" s="192" frq="12304" n="Sky Sport Austria 7"/>
+		<S i="106" t="6" on="85" s="192" frq="11914" n="Sky Sport Austria 8"/>
+		<S i="69" t="c" on="85" s="192" frq="12304" n="Sky Sport Bundesliga"/>
+		<S i="10b" t="6" on="85" s="192" frq="11914" n="Sky Sport Bundesliga 1"/>
+		<S i="115" t="2" on="85" s="192" frq="11758" n="Sky Sport Bundesliga 2"/>
+		<S i="11f" t="c" on="85" s="192" frq="12304" n="Sky Sport Bundesliga 3"/>
+		<S i="129" t="4" on="85" s="192" frq="12032" n="Sky Sport Bundesliga 4"/>
+		<S i="133" t="4" on="85" s="192" frq="12032" n="Sky Sport Bundesliga 5"/>
+		<S i="13d" t="6" on="85" s="192" frq="11914" n="Sky Sport Bundesliga 6"/>
+		<S i="147" t="c" on="85" s="192" frq="12304" n="Sky Sport Bundesliga 7"/>
+		<S i="151" t="10" on="85" s="192" frq="11798" n="Sky Sport Bundesliga 8"/>
+		<S i="101" t="b" on="85" s="192" frq="12382" n="Sky Sport Bundesliga 9"/>
+		<S i="10f" t="b" on="85" s="192" frq="12382" n="Sky Sport Bundesliga 10"/>
+		<S i="228" t="10" on="85" s="192" frq="11798" n="Sky Sport Bundesliga UHD"/>
+		<S i="11" t="6" on="85" s="192" frq="11914" n="Sky Sport F1"/>
+		<S i="90" t="d" on="85" s="192" frq="11992" n="Sky Sport Golf"/>
+		<S i="8d" t="2" on="85" s="192" frq="11758" n="Sky Sport Mix"/>
+		<S i="6c" t="c" on="85" s="192" frq="12304" n="Sky Sport News"/>
+		<S i="91" t="4" on="85" s="192" frq="12032" n="Sky Sport Premier League"/>
+		<S i="72" t="d" on="85" s="192" frq="11992" n="Sky Sport Tennis"/>
+		<S i="81" t="6" on="85" s="192" frq="11914" n="Sky Sport Top Event"/>
+		<S i="229" t="10" on="85" s="192" frq="11798" n="Sky Sport UHD"/>
+	</Bouquet>
 	<Bouquet name="ARD-Radio">
 		<S i="28a7" t="40f" on="1" s="192" frq="11053" n="PULS"/>
 		<S i="28a5" t="40f" on="1" s="192" frq="11053" n="BR24live"/>

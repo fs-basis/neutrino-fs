@@ -177,7 +177,7 @@
 		<S i="8c" t="4" on="85" s="192" frq="12032" n="Warner TV Film"/>
 		<S i="7b" t="10" on="85" s="192" frq="11798" n="Warner TV Serie"/>
 	</Bouquet>
-	<Bouquet name="Spocht">
+	<Bouquet name="SPOCHT">
 		<S i="10c" t="6" on="85" s="192" frq="11914" n="Sky Sport 1"/>
 		<S i="116" t="2" on="85" s="192" frq="11758" n="Sky Sport 2"/>
 		<S i="120" t="c" on="85" s="192" frq="12304" n="Sky Sport 3"/>

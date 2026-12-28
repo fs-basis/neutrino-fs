@@ -893,7 +893,7 @@ void CZapit::SetPidVolume(t_channel_id channel_id, int pid, int percent)
 	if (!channel_id)
 		channel_id = live_channel_id;
 
-	if (!pid && (channel_id == live_channel_id) && current_channel)
+	if ((pid < 0) && (channel_id == live_channel_id) && current_channel)
 		pid = current_channel->getAudioPid();
 	OpenThreads::ScopedLock<OpenThreads::Mutex> m_lock(vol_map_mutex);
 INFO("############################### channel %" PRIx64 " pid %x map size %d percent %d", channel_id, pid, (int)vol_map.size(), percent);
@@ -915,7 +915,7 @@ int CZapit::GetPidVolume(t_channel_id channel_id, int pid, bool ac3)
 	if (!channel_id)
 		channel_id = live_channel_id;
 
-	if (!pid && (channel_id == live_channel_id) && current_channel)
+	if ((pid < 0) && (channel_id == live_channel_id) && current_channel)
 		pid = current_channel->getAudioPid();
 
 	OpenThreads::ScopedLock<OpenThreads::Mutex> m_lock(vol_map_mutex);
@@ -1729,12 +1729,16 @@ bool CZapit::ParseCommand(CBasicMessage::Header &rmsg, int connfd)
 		break;
 	}
 
+#if 0
+	//FIXME howto read aspect mode back?
 	case CZapitMessages::CMD_GET_MODE43: {
 		CZapitMessages::commandInt msg;
+		mode43=videoDecoder->getCroppingMode();
 		msg.val = mode43;
 		CBasicServer::send_data(connfd, &msg, sizeof(msg));
 		break;
 	}
+#endif
 
 	case CZapitMessages::CMD_GETPIDS: {
 		if (current_channel) {

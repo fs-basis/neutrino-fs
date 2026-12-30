@@ -119,6 +119,15 @@
 		<S i="3400" t="3ed" on="1" s="192" frq="11273" n="R9 Oesterreich HD"/>
 		<S i="1335" t="3ef" on="1" s="192" frq="11303" n="ORF HITRADIO OE3 VISUAL"/>
 		<S i="3401" t="3ed" on="1" s="192" frq="11273" n="krone.tv"/>
+		<S i="1331" t="3ef" on="1" s="192" frq="11303" n="ServusTV HD Oesterreich"/>
+		<S i="33ac" t="3eb" on="1" s="192" frq="11244" n="ATV HD"/>
+		<S i="33a7" t="3eb" on="1" s="192" frq="11244" n="ATV2 HD"/>
+		<S i="14b8" t="407" on="1" s="192" frq="11671" n="PULS 24 HD"/>
+		<S i="4e27" t="43a" on="1" s="192" frq="12051" n="PULS 4 Austria"/>
+		<S i="14b7" t="407" on="1" s="192" frq="11671" n="PULS 4 HD Austria"/>
+		<S i="101c" t="451" on="35" s="192" frq="12515" n="CANAL+ Action"/>
+		<S i="1020" t="451" on="35" s="192" frq="12515" n="CANAL+ Golf"/>
+		<S i="10cc" t="418" on="1" s="192" frq="11186" n="SPORTDIGITAL FUSSBALL HD"/>
 		<S i="1338" t="3ef" on="1" s="192" frq="11303" n="ORF HITRADIO OE3"/>
 		<S i="1350" t="3ef" on="1" s="192" frq="11303" n="ORF B"/>
 		<S i="134d" t="3ef" on="1" s="192" frq="11303" n="ORF FM4"/>

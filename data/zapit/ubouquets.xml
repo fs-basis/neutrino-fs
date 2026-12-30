@@ -4,9 +4,10 @@
 		<S i="445d" t="453" on="1" s="192" frq="12545" n="ProSieben"/>
 		<S i="4461" t="453" on="1" s="192" frq="12545" n="Pro7 MAXX"/>
 		<S i="445c" t="453" on="1" s="192" frq="12545" n="SAT.1"/>
+		<S i="4464" t="453" on="1" s="192" frq="12545" n="SAT.1 NRW"/>
+		<S i="4466" t="453" on="1" s="192" frq="12545" n="SAT.2"/>
 		<S i="445e" t="453" on="1" s="192" frq="12545" n="kabel eins"/>
 		<S i="4460" t="453" on="1" s="192" frq="12545" n="SAT.1 Gold"/>
-		<S i="4464" t="453" on="1" s="192" frq="12545" n="SAT.1 NRW"/>
 		<S i="7008" t="436" on="1" s="192" frq="11973" n="Nick/Comedy Central+1"/>
 		<S i="7004" t="436" on="1" s="192" frq="11973" n="Comedy Central"/>
 		<S i="2856" t="401" on="1" s="192" frq="11582" n="BR Fernsehen Nord HD"/>
@@ -65,7 +66,7 @@
 		<S i="308" t="5" on="85" s="192" frq="12460" n="DMF"/>
 		<S i="4462" t="453" on="1" s="192" frq="12545" n="sixx"/>
 		<S i="33" t="21" on="85" s="192" frq="12480" n="TELE 5"/>
-		<S i="701" t="5" on="85" s="192" frq="12460" n="Disney Channel"/>
+		<S i="701" t="5" on="85" s="192" frq="12460" n="DISNEY TV"/>
 		<S i="26" t="f" on="85" s="192" frq="10921" n="HGTV"/>
 		<S i="6fff" t="436" on="1" s="192" frq="11973" n="MTV"/>
 		<S i="41" t="7" on="85" s="192" frq="12148" n="DELUXE MUSIC"/>
@@ -75,8 +76,9 @@
 		<S i="ef75" t="3f9" on="1" s="192" frq="11464" n="ProSieben HD"/>
 		<S i="ef78" t="3f9" on="1" s="192" frq="11464" n="Pro7 MAXX HD"/>
 		<S i="ef74" t="3f9" on="1" s="192" frq="11464" n="SAT.1 HD"/>
+		<S i="14c1" t="407" on="1" s="192" frq="11671" n="SAT.2 HD"/>
 		<S i="ef76" t="3f9" on="1" s="192" frq="11464" n="kabel eins HD"/>
-		<S i="157c" t="41f" on="1" s="192" frq="10803" n="Disney Channel HD"/>
+		<S i="157c" t="41f" on="1" s="192" frq="10803" n="DISNEY TV HD"/>
 		<S i="6fec" t="436" on="1" s="192" frq="11973" n="Comedy Central HD"/>
 		<S i="ef10" t="421" on="1" s="192" frq="10832" n="RTL HD"/>
 		<S i="a" t="40b" on="1" s="192" frq="10994" n="RTL UHD"/>
@@ -95,16 +97,7 @@
 		<S i="ef77" t="3f9" on="1" s="192" frq="11464" n="SIXX HD"/>
 		<S i="ef7a" t="3f9" on="1" s="192" frq="11464" n="SAT.1 GOLD HD"/>
 		<S i="6fee" t="436" on="1" s="192" frq="11973" n="MTV HD"/>
-		<S i="29d0" t="45c" on="1" s="192" frq="12670" n="Crime Time HD"/>
 		<S i="157f" t="41f" on="1" s="192" frq="10803" n="Deluxe Music HD"/>
-		<S i="296b" t="45a" on="1" s="192" frq="12640" n="Deluxe Dance by Kontor HD"/>
-		<S i="296f" t="45a" on="1" s="192" frq="12640" n="Deluxe Rap HD"/>
-		<S i="296d" t="45a" on="1" s="192" frq="12640" n="Just Cooking HD"/>
-		<S i="29cc" t="45c" on="1" s="192" frq="12670" n="Just Fishing HD"/>
-		<S i="2968" t="45a" on="1" s="192" frq="12640" n="One Terra HD"/>
-		<S i="29d3" t="45c" on="1" s="192" frq="12670" n="Höhenrausch HD"/>
-		<S i="29d1" t="45c" on="1" s="192" frq="12670" n="SERIEN + HD"/>
-		<S i="2969" t="45a" on="1" s="192" frq="12640" n="Xplore HD"/>
 		<S i="30d6" t="413" on="1" s="192" frq="11112" n="Eurosport 1 HD"/>
 		<S i="1581" t="41f" on="1" s="192" frq="10803" n="SPORT1 HD"/>
 		<S i="2" t="40b" on="1" s="192" frq="10994" n="UHD1 by ASTRA / HD+"/>
@@ -187,7 +180,7 @@
 		<S i="148" t="c" on="85" s="192" frq="12304" n="Sky Sport 7"/>
 		<S i="152" t="10" on="85" s="192" frq="11798" n="Sky Sport 8"/>
 		<S i="102" t="b" on="85" s="192" frq="12382" n="Sky Sport 9"/>
-		<S i="10d" t="b" on="85" s="192" frq="12382" n="Sky Sport 10"/>		
+		<S i="10d" t="b" on="85" s="192" frq="12382" n="Sky Sport 10"/>
 		<S i="8f" t="4" on="85" s="192" frq="12032" n="Sky Sport Austria 1"/>
 		<S i="149" t="d" on="85" s="192" frq="11992" n="Sky Sport Austria 2"/>
 		<S i="153" t="2" on="85" s="192" frq="11758" n="Sky Sport Austria 3"/>
@@ -220,6 +213,8 @@
 	<Bouquet name="ARD-Radio">
 		<S i="28a7" t="40f" on="1" s="192" frq="11053" n="PULS"/>
 		<S i="28a5" t="40f" on="1" s="192" frq="11053" n="BR24live"/>
+		<S i="28f1" t="425" on="1" s="192" frq="10891" n="MDR KLASSIK"/>
+		<S i="28a6" t="40f" on="1" s="192" frq="11053" n="BR Schlager"/>
 		<S i="28f6" t="425" on="1" s="192" frq="10891" n="Antenne Brbg."/>
 		<S i="28f9" t="425" on="1" s="192" frq="10891" n="Fritz"/>
 		<S i="28f4" t="425" on="1" s="192" frq="10891" n="rbb24 Inforadio"/>
@@ -234,7 +229,6 @@
 		<S i="28e5" t="425" on="1" s="192" frq="10891" n="DASDING vom hr"/>
 		<S i="28f0" t="425" on="1" s="192" frq="10891" n="MDR AKTUELL"/>
 		<S i="28ee" t="425" on="1" s="192" frq="10891" n="MDR JUMP"/>
-		<S i="28f1" t="425" on="1" s="192" frq="10891" n="MDR KLASSIK"/>
 		<S i="28ed" t="425" on="1" s="192" frq="10891" n="MDR KULTUR"/>
 		<S i="28eb" t="425" on="1" s="192" frq="10891" n="MDR S-ANHALT MD"/>
 		<S i="28ea" t="425" on="1" s="192" frq="10891" n="MDR SACHSEN DD"/>
@@ -246,7 +240,7 @@
 		<S i="28ac" t="40f" on="1" s="192" frq="11053" n="NDR 2 NDS"/>
 		<S i="28b0" t="40f" on="1" s="192" frq="11053" n="NDR 90,3"/>
 		<S i="28b5" t="40f" on="1" s="192" frq="11053" n="NDR Blue"/>
-		<S i="28ae" t="40f" on="1" s="192" frq="11053" n="NDR Info NDS"/>
+		<S i="28ae" t="40f" on="1" s="192" frq="11053" n="NDR Info"/>
 		<S i="28b4" t="40f" on="1" s="192" frq="11053" n="NDR Info Spezial"/>
 		<S i="28ad" t="40f" on="1" s="192" frq="11053" n="NDR Kultur"/>
 		<S i="28b6" t="40f" on="1" s="192" frq="11053" n="NDR Schlager"/>
@@ -278,7 +272,6 @@
 		<S i="28a0" t="40f" on="1" s="192" frq="11053" n="Bayern 1"/>
 		<S i="28a1" t="40f" on="1" s="192" frq="11053" n="Bayern 2"/>
 		<S i="28a2" t="40f" on="1" s="192" frq="11053" n="BAYERN 3"/>
-		<S i="28a6" t="40f" on="1" s="192" frq="11053" n="BR Schlager"/>
 		<S i="28a8" t="40f" on="1" s="192" frq="11053" n="BR-Heimat"/>
 		<S i="28a3" t="40f" on="1" s="192" frq="11053" n="BR-KLASSIK"/>
 		<S i="28a4" t="40f" on="1" s="192" frq="11053" n="BR24"/>

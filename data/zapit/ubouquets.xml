@@ -12,10 +12,7 @@
 		<S i="7004" t="436" on="1" s="192" frq="11973" n="Comedy Central"/>
 		<S i="2856" t="401" on="1" s="192" frq="11582" n="BR Fernsehen Nord HD"/>
 		<S i="2855" t="401" on="1" s="192" frq="11582" n="BR Fernsehen Süd HD"/>
-		<S i="2889" t="40f" on="1" s="192" frq="11053" n="ARD alpha HD"/>
 		<S i="283d" t="3fb" on="1" s="192" frq="11494" n="Das Erste HD"/>
-		<S i="2887" t="40f" on="1" s="192" frq="11053" n="tagesschau24 HD"/>
-		<S i="2888" t="40f" on="1" s="192" frq="11053" n="ONE HD"/>
 		<S i="2873" t="425" on="1" s="192" frq="10891" n="hr-fernsehen HD"/>
 		<S i="2871" t="425" on="1" s="192" frq="10891" n="MDR S-Anhalt HD"/>
 		<S i="2870" t="425" on="1" s="192" frq="10891" n="MDR Sachsen HD"/>
@@ -46,8 +43,8 @@
 		<S i="2b8e" t="3f2" on="1" s="192" frq="11347" n="3sat HD"/>
 		<S i="2b98" t="3f2" on="1" s="192" frq="11347" n="KiKA HD"/>
 		<S i="2b66" t="3f3" on="1" s="192" frq="11362" n="ZDF HD"/>
-		<S i="2b7a" t="3f3" on="1" s="192" frq="11362" n="zdf_neo HD"/>
-		<S i="2ba2" t="3f2" on="1" s="192" frq="11347" n="ZDFinfo HD"/>
+		<S i="2b7a" t="3f3" on="1" s="192" frq="11362" n="neo HD"/>
+		<S i="2ba2" t="3f2" on="1" s="192" frq="11347" n="INFO HD"/>
 		<S i="7a4c" t="410" on="1" s="192" frq="11068" n="SACHSEN EINS"/>
 		<S i="2ee3" t="441" on="1" s="192" frq="12188" n="RTL Television"/>
 		<S i="2f30" t="441" on="1" s="192" frq="12188" n="RTLup"/>
@@ -63,13 +60,16 @@
 		<S i="2f3a" t="441" on="1" s="192" frq="12188" n="ntv"/>
 		<S i="304" t="5" on="85" s="192" frq="12460" n="TLC"/>
 		<S i="30" t="5" on="85" s="192" frq="12460" n="N24 DOKU"/>
-		<S i="308" t="5" on="85" s="192" frq="12460" n="DMF"/>
 		<S i="4462" t="453" on="1" s="192" frq="12545" n="sixx"/>
 		<S i="33" t="21" on="85" s="192" frq="12480" n="TELE 5"/>
 		<S i="701" t="5" on="85" s="192" frq="12460" n="DISNEY TV"/>
 		<S i="26" t="f" on="85" s="192" frq="10921" n="HGTV"/>
 		<S i="6fff" t="436" on="1" s="192" frq="11973" n="MTV"/>
 		<S i="41" t="7" on="85" s="192" frq="12148" n="DELUXE MUSIC"/>
+		<S i="2889" t="40f" on="1" s="192" frq="11053" n="TELEGOLD HD"/>
+		<S i="308" t="5" on="85" s="192" frq="12460" n="DMF"/>
+		<S i="2888" t="40f" on="1" s="192" frq="11053" n="DMF 1 HD"/>
+		<S i="2887" t="40f" on="1" s="192" frq="11053" n="DMF 3 HD"/>
 	</Bouquet>
 	<Bouquet name="HD +" epg="1">
 		<S i="183d" t="40b" on="1" s="192" frq="10994" n="Pro7Sat.1 UHD"/>
@@ -224,6 +224,11 @@
 		<S i="28a5" t="40f" on="1" s="192" frq="11053" n="BR24live"/>
 		<S i="28f1" t="425" on="1" s="192" frq="10891" n="MDR KLASSIK"/>
 		<S i="28a6" t="40f" on="1" s="192" frq="11053" n="BR Schlager"/>
+		<S i="28b5" t="40f" on="1" s="192" frq="11053" n="NDR Blue"/>
+		<S i="28b4" t="40f" on="1" s="192" frq="11053" n="NDR Info Spezial"/>
+		<S i="28b6" t="40f" on="1" s="192" frq="11053" n="NDR Schlager"/>
+		<S i="28da" t="40f" on="1" s="192" frq="11053" n="Die Maus"/>
+		<S i="28db" t="40f" on="1" s="192" frq="11053" n="WDR Event"/>
 		<S i="28f6" t="425" on="1" s="192" frq="10891" n="Antenne Brbg."/>
 		<S i="28f9" t="425" on="1" s="192" frq="10891" n="Fritz"/>
 		<S i="28f4" t="425" on="1" s="192" frq="10891" n="rbb24 Inforadio"/>
@@ -248,11 +253,8 @@
 		<S i="28b2" t="40f" on="1" s="192" frq="11053" n="NDR 1 Radio MV SN"/>
 		<S i="28ac" t="40f" on="1" s="192" frq="11053" n="NDR 2 NDS"/>
 		<S i="28b0" t="40f" on="1" s="192" frq="11053" n="NDR 90,3"/>
-		<S i="28b5" t="40f" on="1" s="192" frq="11053" n="NDR Blue"/>
 		<S i="28ae" t="40f" on="1" s="192" frq="11053" n="NDR Info"/>
-		<S i="28b4" t="40f" on="1" s="192" frq="11053" n="NDR Info Spezial"/>
 		<S i="28ad" t="40f" on="1" s="192" frq="11053" n="NDR Kultur"/>
-		<S i="28b6" t="40f" on="1" s="192" frq="11053" n="NDR Schlager"/>
 		<S i="28b1" t="40f" on="1" s="192" frq="11053" n="NDR1 Welle Nord KI"/>
 		<S i="28ba" t="40f" on="1" s="192" frq="11053" n="Bremen Eins"/>
 		<S i="28bd" t="40f" on="1" s="192" frq="11053" n="Bremen NEXT"/>
@@ -272,17 +274,15 @@
 		<S i="28d3" t="40f" on="1" s="192" frq="11053" n="1LIVE"/>
 		<S i="28d9" t="40f" on="1" s="192" frq="11053" n="1LIVE diGGi"/>
 		<S i="28d8" t="40f" on="1" s="192" frq="11053" n="COSMO"/>
-		<S i="28da" t="40f" on="1" s="192" frq="11053" n="Die Maus"/>
 		<S i="28d4" t="40f" on="1" s="192" frq="11053" n="WDR 2"/>
 		<S i="28d5" t="40f" on="1" s="192" frq="11053" n="WDR 3"/>
 		<S i="28d6" t="40f" on="1" s="192" frq="11053" n="WDR 4"/>
 		<S i="28d7" t="40f" on="1" s="192" frq="11053" n="WDR 5"/>
-		<S i="28db" t="40f" on="1" s="192" frq="11053" n="WDR Event"/>
 		<S i="28a0" t="40f" on="1" s="192" frq="11053" n="Bayern 1"/>
 		<S i="28a1" t="40f" on="1" s="192" frq="11053" n="Bayern 2"/>
 		<S i="28a2" t="40f" on="1" s="192" frq="11053" n="BAYERN 3"/>
 		<S i="28a8" t="40f" on="1" s="192" frq="11053" n="BR-Heimat"/>
-		<S i="28a3" t="40f" on="1" s="192" frq="11053" n="BR-KLASSIK"/>
+		<S i="28a3" t="40f" on="1" s="192" frq="11053" n="BR KLASSIK"/>
 		<S i="28a4" t="40f" on="1" s="192" frq="11053" n="BR24"/>
 	</Bouquet>
 	<Bouquet name="Favorites">

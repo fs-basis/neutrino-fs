@@ -106,8 +106,7 @@ static bool messaging_zap_detected = false;
 //NTP-Config
 #define CONF_FILE CONFIGDIR "/neutrino.conf"
 
-std::string ntp_system_cmd_prefix = find_executable("ntpdate") + " ";
-
+std::string ntp_system_cmd_prefix = "/usr/sbin/rdate -s "; // from busybox
 std::string ntp_system_cmd;
 std::string ntpserver;
 int ntprefresh;
